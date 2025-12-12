@@ -1,0 +1,84 @@
+/* NEOMART Premium Modern Styles */
+
+/* Ensure smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(122, 95, 255, 0.4);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(122, 95, 255, 0.6);
+}
+
+/* Selection color */
+::selection {
+  background: rgba(122, 95, 255, 0.2);
+  color: #7A5FFF;
+}
+
+/* Firefox scrollbar */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(122, 95, 255, 0.4) rgba(255, 255, 255, 0.8);
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #7A5FFF;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for all interactive elements */
+button,
+a,
+.group {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animated logo glow */
+@keyframes brand-glow-move {
+  0% {
+    background-position: 0% 50%;
+    text-shadow: 0 0 20px rgba(122, 95, 255, 0.3);
+  }
+  50% {
+    background-position: 100% 50%;
+    text-shadow: 0 0 30px rgba(122, 95, 255, 0.4);
+  }
+  100% {
+    background-position: 0% 50%;
+    text-shadow: 0 0 20px rgba(122, 95, 255, 0.3);
+  }
+}
+
+.animate-brand-en-glow-move {
+  animation: brand-glow-move 6s ease-in-out infinite;
+}
+
+/* Subtle pulse animation */
+@keyframes subtle-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse {
+  animation: subtle-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
